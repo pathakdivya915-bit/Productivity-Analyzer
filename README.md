@@ -67,11 +67,6 @@ javac DeveloperProductivityAnalyzer.java
 java DeveloperProductivityAnalyzer
 ```
 
-## Application Screenshots
-
-Screenshots of the application interface will be added here.
-
-<!-- Add your application screenshots here -->
 
 ## Future Improvements
 
